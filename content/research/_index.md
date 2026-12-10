@@ -40,9 +40,9 @@ Behavioral economics and consumer decision-making; AI and technology-enabled ser
 
 **[6]** **Jung, H.**, & Nicolau, J. L. (2026). Asymmetric effects of customer satisfaction on firm value: Loss aversion across tourism business models. Under review at *International Journal of Hospitality Management*.
 
-**[5]** **Jung, H.**, & Nicolau, J. L. (2026). Riding the wave together: Demand disclosures and firm value in the cruise industry. Under review at *International Journal of Hospitality Management*.
+**[5]** **Jung, H.**, & Nicolau, J. L. (2026). Riding the wave together: Demand disclosures and firm value in the cruise industry. Under review at *Tourism Management*.
 
-**[4]** **Jung, H.**, Campayo, F., Sellers, R., & Nicolau, J. L. (2026). Value of hotel strategic alliances: In search of boundary conditions. Under review at *Current Issues in Tourism*.
+**[4]** **Jung, H.**, Campayo, F., Sellers, R., & Nicolau, J. L. (2026). Value of hotel strategic alliances: In search of boundary conditions. Under review at *International Journal of Tourism Research*.
 
 **[3]** Campayo, F., **Jung, H.**, & Nicolau, J. L. (2026). Only the paranoid survive? Vagueness as a boundary condition of CEO paranoia in hotels. Under review at *Tourism Management*.
 
