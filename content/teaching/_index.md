@@ -21,9 +21,9 @@ Blacksburg, VA, United States (Aug. 2023–Present)
 **Instructor of Record**
 
 - HTM 4454 — Hospitality Revenue Management
-  - Teach revenue management as a sequence of lodging decisions involving demand, pricing, inventory, and distribution
-  - Build each module around hands-on analyses of industry data, covering performance measurement, forecasting, pricing, inventory, displacement, and channel decisions
-  - Use STR benchmarking reports and case discussions so students practice interpreting performance and justifying revenue-management decisions
+  - Taught revenue management as a sequence of lodging decisions involving demand, pricing, inventory, and distribution
+  - Built each module around hands-on analyses of industry data, covering performance measurement, forecasting, pricing, inventory, displacement, and channel decisions
+  - Used STR benchmarking reports and case discussions so students practiced interpreting performance and justifying revenue-management decisions
 - HTM 4484 — International Tourism
   - Designed and taught a data-driven curriculum covering international tourism statistics, origin-destination flows, and destination competitiveness
   - Led hands-on lab sessions in which students retrieved data from international tourism databases, analyzed it, and created visualizations
